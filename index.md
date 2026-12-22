@@ -6,7 +6,7 @@ title: Home
 <section class="home-intro">
   <div class="container home-intro-grid">
     <figure class="home-portrait">
-      <img src="{{ '/assets/images/home.jpg' | relative_url }}" alt="Weiyi Pan in Porto, Portugal">
+      <img src="{{ '/assets/images/home.webp' | relative_url }}" alt="Portrait of Weiyi Pan by the sea">
     </figure>
 
     <div class="home-bio">
