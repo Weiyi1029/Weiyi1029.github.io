@@ -10,7 +10,7 @@ title: Research
       <h2>Spintronics & spin-orbit phenomena</h2>
       <p>I investigate current-induced spin responses, transport properties, and spin-orbit torques in realistic materials. The goal is to understand how crystal symmetry, electronic structure, and spin-orbit coupling shape experimentally measurable response tensors.</p>
       <p>Typical tools include density-functional theory, Wannier tight-binding models, Kubo response theory, and semiclassical transport calculations.</p>
-      <p class="research-references"><span>Representative works:</span> <a href="https://arxiv.org/abs/2608.07731" target="_blank" rel="noopener">arXiv:2608.07731 (2026)</a>; <a href="https://journals.aps.org/prb/abstract/10.1103/np2g-86h3" target="_blank" rel="noopener">Phys. Rev. B 114, 115135 (2026)</a>.</p>
+      <p class="research-references"><span>Representative works:</span> <a href="https://doi.org/10.1103/447j-y4rq" target="_blank" rel="noopener">Phys. Rev. B 114, 204411 (2026)</a>; <a href="https://journals.aps.org/prb/abstract/10.1103/np2g-86h3" target="_blank" rel="noopener">Phys. Rev. B 114, 115135 (2026)</a>.</p>
     </div>
     <figure class="research-figure">
       <img src="{{ '/assets/images/research/spintronics.png' | relative_url }}" alt="Schematic illustration of spin-orbit torque in a ferromagnet/nonmagnet heterostructure">

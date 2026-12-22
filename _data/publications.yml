@@ -1,8 +1,42 @@
 - year: 2026
+  title: "Spin-helix geometry governs the Edelstein effect in p-wave magnets"
+  authors: "Haozhou Cai, Jian Wu, and Weiyi Pan"
+  venue: "arXiv:2612.34440 (2026)"
+  url: "https://arxiv.org/abs/2612.34440"
+  corresponding: true
+
+- year: 2026
+  title: "Twist-Chirality Correspondence in Homobilayers: Reversal of Radial Edelstein Effect and Altermagnetic Spin Splitting"
+  authors: "Weiyi Pan and Jaroslav Fabian"
+  venue: "arXiv:2612.06160 (2026)"
+  url: "https://arxiv.org/abs/2612.06160"
+  corresponding: true
+
+- year: 2026
+  title: "Switching between antiferromagnetic and ferromagnetic skyrmions in two-dimensional magnets"
+  authors: "Xinyang Jiang, Jian Wu, and Weiyi Pan"
+  venue: "Physical Review B (2026)"
+  url: "https://doi.org/10.1103/fr5j-c1lr"
+
+- year: 2026
+  title: "Reversible nonrelativistic magnon spin transport in ferroelastic altermagnets"
+  authors: "Haozhou Cai, Jian Wu, and Weiyi Pan"
+  venue: "Physical Review B 114, 254423 (2026)"
+  url: "https://doi.org/10.1103/sq14-bc56"
+
+- year: 2026
+  title: "Néel-vector-dependent magneto-optical and spin Hall responses in altermagnetic CrSb"
+  authors: "Zongying Wang and Weiyi Pan"
+  venue: "Physical Review B 114, 204421 (2026)"
+  url: "https://doi.org/10.1103/148w-67vq"
+  corresponding: true
+
+- year: 2026
   title: "Ferroelectric-controllable spin-orbit torque in two-dimensional multiferroic heterostructure"
   authors: "Weiyi Pan, Gusthavo M. S. Brizolla, and Jaroslav Fabian"
-  venue: "Accepted in Physical Review B; arXiv:2608.07731"
-  url: "https://arxiv.org/abs/2608.07731"
+  venue: "Physical Review B 114, 204411 (2026)"
+  url: "https://doi.org/10.1103/447j-y4rq"
+  corresponding: true
 
 - year: 2026
   title: "Dimensional crossover and local strain induced deflection of the spin spiral state in multiferroic NiI₂"
@@ -31,10 +65,10 @@
   url: "https://doi.org/10.1073/pnas.2530708123"
 
 - year: 2026
-  title: "Reversible nonrelativistic magnon spin transport in ferroelastic altermagnets"
-  authors: "Haozhou Cai, Jian Wu, and Weiyi Pan"
-  venue: "arXiv:2606.22186 (2026)"
-  url: "https://arxiv.org/abs/2606.22186"
+  title: "Electric Field Induced Multi-Space Topological Phase Transitions in Janus Monolayer MnBi₂Se₂Te₂"
+  authors: "Kefan Zhang, Jian Wu, and Weiyi Pan"
+  venue: "arXiv:2607.05631 (2026)"
+  url: "https://arxiv.org/abs/2607.05631"
 
 - year: 2026
   title: "Tunable Edelstein effect in the intrinsic two-dimensional ferroelectric metal PtBi₂"
