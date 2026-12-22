@@ -17,12 +17,14 @@
   authors: "Xinyang Jiang, Jian Wu, and Weiyi Pan"
   venue: "Physical Review B (2026)"
   url: "https://doi.org/10.1103/fr5j-c1lr"
+  corresponding: true
 
 - year: 2026
   title: "Reversible nonrelativistic magnon spin transport in ferroelastic altermagnets"
   authors: "Haozhou Cai, Jian Wu, and Weiyi Pan"
   venue: "Physical Review B 114, 254423 (2026)"
   url: "https://doi.org/10.1103/sq14-bc56"
+  corresponding: true
 
 - year: 2026
   title: "Néel-vector-dependent magneto-optical and spin Hall responses in altermagnetic CrSb"
